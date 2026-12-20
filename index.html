@@ -3,337 +3,421 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Etoju Emmanuel | Mobile App and Automation Developer</title>
-<meta name="description" content="Etoju Emmanuel builds Android apps with React Native and Expo, plus automation tools for businesses in Uganda. See projects, experience and get in touch.">
-<meta property="og:title" content="Etoju Emmanuel | Mobile App and Automation Developer">
-<meta property="og:description" content="Android apps, business systems and automation tools for real businesses.">
+<title>Etoju Emmanuel | Technology Professional and Software Developer</title>
+<meta name="description" content="Etoju Emmanuel is a software developer and IT professional in Uganda. Mobile apps with Expo and React Native, back end APIs, networking and IT support.">
+<meta property="og:title" content="Etoju Emmanuel | Software Developer">
+<meta property="og:description" content="Mobile and web apps, back end APIs, networking and IT support.">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#050A18">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Etoju Emmanuel","jobTitle":"Software Developer and IT Professional","email":"mailto:etojue@gmail.com","telephone":"0767217589","url":"https://github.com/etojuemmanuel","address":{"@type":"PostalAddress","addressCountry":"UG"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#EEF3F0;--surface:#fff;--ink:#13201F;--muted:#475755;--line:#d4dfda;--brand:#0E3B3C;--gold:#F2B632;--red:#D2442F;--teal:#1F7A7A;
---head:"Bricolage Grotesque","Trebuchet MS",Arial,sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-[data-theme="dark"]{--bg:#0A1A1B;--surface:#112627;--ink:#EAF2F0;--muted:#A9BDBA;--line:#21403f}
+:root{--ink:#050A18;--navy:#08122B;--panel:#0C1B3A;--panel2:#10244B;--blue:#1E7BFF;--cyan:#2BD4E0;--tx:#E8EEF9;--mu:#9AA8C4;--ln:#1B2B50;
+--d:"Syne","Trebuchet MS",Arial,sans-serif;--b:"Manrope",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--m:"JetBrains Mono",ui-monospace,Consolas,monospace;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px;transition:background .3s,color .3s}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--ink);color:var(--tx);font:400 17px/1.65 var(--b);overflow-x:hidden}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:var(--head);line-height:1.12}
-#prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gold);z-index:60}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--d);line-height:1.08;letter-spacing:-.01em}
+.lb{font:500 .9rem var(--m);color:var(--cyan);margin-bottom:12px}
+h2{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:800;margin-bottom:14px}
+#pg{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));z-index:80}
+.btn{display:inline-block;padding:14px 24px;border-radius:8px;font:700 1rem var(--b);text-decoration:none;border:1px solid var(--ln);background:none;color:var(--tx);cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--blue)}
+.btn.f{background:var(--blue);border-color:var(--blue);color:#04122b}
+.btn.f:hover{background:#4290ff}
 
-/* header + hero */
-.top{position:sticky;top:0;z-index:50;background:rgba(11,47,48,.92);backdrop-filter:blur(8px);color:#fff}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0}
-.logo{font-family:var(--head);font-weight:700;font-size:1.15rem;text-decoration:none}
-.bar nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-.bar nav a{text-decoration:none;font-size:.95rem;opacity:.9}
-.bar nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
-#theme{background:none;border:2px solid rgba(255,255,255,.35);color:#fff;border-radius:99px;padding:4px 12px;cursor:pointer;font:inherit;font-size:.85rem}
-.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0B2F30,#0E3B3C 55%,#154A4B);color:#fff}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:84px}
-.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.5;animation:float 9s ease-in-out infinite}
-.o1{width:220px;height:220px;background:radial-gradient(circle,#F2B632 0,transparent 68%);top:-40px;left:6%}
-.o2{width:300px;height:300px;background:radial-gradient(circle,#2a9d9d 0,transparent 68%);bottom:-90px;left:42%;animation-delay:-3s}
-.o3{width:160px;height:160px;background:radial-gradient(circle,#D2442F 0,transparent 68%);top:30%;right:4%;animation-delay:-6s}
-@keyframes float{0%,100%{transform:translateY(0) translateX(0)}50%{transform:translateY(-28px) translateX(14px)}}
-.hero h1{font-size:clamp(2.2rem,5vw,3.7rem);font-weight:700;max-width:15ch}
-.hero .sub{margin-top:18px;font-size:1.15rem;color:#d5e3e1;min-height:1.7em}
-.hero .sub b{color:var(--gold);font-weight:600}
-.caret{display:inline-block;width:2px;height:1.1em;background:var(--gold);vertical-align:-3px;margin-left:2px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.hero p.about{margin-top:14px;max-width:48ch;color:#c4d6d3}
-.cta{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
-.btn{display:inline-block;padding:13px 22px;border-radius:8px;font:600 1rem var(--body);text-decoration:none;border:2px solid var(--gold);cursor:pointer;background:none;color:inherit}
-.btn.main{background:var(--gold);color:#13201F}
-.btn:hover{filter:brightness(1.1)}
+/* header */
+#hd{position:fixed;top:0;left:0;right:0;z-index:70;background:rgba(5,10,24,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+.nv{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:grid;place-items:center;width:48px;height:44px;background:var(--blue);color:#04122b;border-radius:8px;font:700 1rem var(--m);text-decoration:none}
+#nav{display:flex;gap:6px;align-items:center}
+#nav a{padding:8px 12px;border-radius:6px;text-decoration:none;color:var(--mu);font-weight:500;font-size:.95rem}
+#nav a:hover,#nav a.on{color:#fff;background:var(--panel)}
+#nav a.cv{border:1px solid var(--blue);color:#fff}
+#mb{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+#mb i{display:block;height:2px;background:#fff;margin:6px 8px;transition:transform .25s,opacity .25s}
+#mb[aria-expanded="true"] i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+#mb[aria-expanded="true"] i:nth-child(2){opacity:0}
+#mb[aria-expanded="true"] i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 
-/* phone */
-.stage{position:relative;display:grid;place-items:center;min-height:430px}
-.phone{position:relative;z-index:2;width:236px;height:420px;border:9px solid #061a1b;border-radius:34px;background:#f6f9f8;overflow:hidden;box-shadow:0 24px 48px rgba(0,0,0,.4);animation:tilt 7s ease-in-out infinite}
-@keyframes tilt{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg) translateY(-8px)}}
-.scr{position:absolute;inset:0;padding:18px 14px;color:#13201F;opacity:0;transition:opacity .6s}
-.scr.on{opacity:1}
-.scr h4{font-family:var(--head);font-size:1.05rem;margin-bottom:12px}
-.plan{border-radius:14px;padding:14px;margin-bottom:10px;color:#fff;display:flex;justify-content:space-between;align-items:center;font-family:var(--head);font-weight:700}
-.plan span{font:500 .7rem var(--body);background:rgba(255,255,255,.22);padding:3px 9px;border-radius:99px}
-.silver{background:#5F7F9C}.gold{background:#C98F10}.plat{background:#5B47C7}
-.map{height:170px;border-radius:14px;background:linear-gradient(135deg,#cfe3dc,#e8f1ed);position:relative;overflow:hidden;margin-bottom:12px}
-.map i{position:absolute;width:14px;height:14px;border-radius:50%;background:var(--red);border:3px solid #fff;left:30%;top:60%;animation:drive 3.2s ease-in-out infinite alternate}
-@keyframes drive{to{left:68%;top:28%}}
-.row{background:#fff;border:1px solid #d4dfda;border-radius:10px;padding:10px 12px;margin-bottom:9px;display:flex;justify-content:space-between;font-size:.82rem}
-.row em{font-style:normal;color:#1F7A7A;font-weight:600}
-.go{display:block;text-align:center;background:#0E3B3C;color:#fff;border-radius:10px;padding:10px;font-weight:600;font-size:.9rem}
-.chip{position:absolute;z-index:3;background:#fff;color:#13201F;font:600 .8rem var(--body);padding:6px 12px;border-radius:99px;box-shadow:0 8px 18px rgba(0,0,0,.25);animation:float 6s ease-in-out infinite}
-.c1{top:14%;left:2%}.c2{top:44%;right:0;animation-delay:-2s}.c3{bottom:10%;left:6%;animation-delay:-4s}
-.note{position:absolute;bottom:0;font-size:.75rem;color:#9fb5b3;z-index:3}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 60px;overflow:hidden;background:radial-gradient(900px 500px at 80% 20%,#0d2a66 0,transparent 60%),radial-gradient(700px 400px at 0% 100%,#06324a 0,transparent 60%),var(--ink)}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.8}
+.hero .w{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6.4vw,4.6rem);font-weight:800}
+.role{font:500 1.2rem var(--m);margin-top:18px;color:var(--mu);min-height:1.8em}
+.role b{color:var(--cyan);font-weight:500}
+.cur{display:inline-block;width:2px;height:1.1em;background:var(--cyan);vertical-align:-3px;margin-left:3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.hero p.in{margin-top:16px;max-width:50ch;color:var(--mu);font-size:1.1rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.cd{position:relative;background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--ln);border-radius:18px;padding:34px 26px 26px;text-align:center}
+.ph{position:relative;width:min(260px,70%);margin:6px auto 22px}
+.ph img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:18px;border:3px solid var(--blue);position:relative;z-index:2;background:var(--panel)}
+.ring{position:absolute;inset:-26px;border:2px dashed rgba(43,212,224,.45);border-radius:50%;animation:sp 40s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.chip{position:absolute;z-index:3;background:var(--ink);border:1px solid var(--blue);color:var(--tx);font:500 .78rem var(--m);padding:5px 11px;border-radius:99px;animation:fl 6s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.k1{top:-14px;left:-34px}.k2{top:20%;right:-44px;animation-delay:-2s}.k3{bottom:16%;left:-48px;animation-delay:-4s}.k4{bottom:-12px;right:-26px;animation-delay:-1s}
+.cd h3{font-size:1.5rem}
+.cd .sub{color:var(--mu);font-size:.95rem;margin-top:2px}
+.sig{font:600 1.7rem "Dancing Script",cursive;color:var(--blue);margin-top:14px}
+.scroll{position:absolute;bottom:20px;left:50%;width:22px;height:36px;border:2px solid var(--mu);border-radius:12px;opacity:.6}
+.scroll::after{content:"";position:absolute;left:50%;top:6px;width:4px;height:7px;margin-left:-2px;border-radius:2px;background:var(--cyan);animation:sc 1.6s ease-in-out infinite}
+@keyframes sc{0%{transform:translateY(0);opacity:1}100%{transform:translateY(12px);opacity:0}}
 
+.av{display:inline-flex;align-items:center;gap:10px;font:500 .85rem var(--m);color:var(--cyan);border:1px solid var(--ln);background:rgba(12,27,58,.7);padding:6px 14px;border-radius:99px;margin-bottom:18px}
+.av i{width:9px;height:9px;border-radius:50%;background:#3DDC84;animation:pu 2s infinite}
+@keyframes pu{0%{box-shadow:0 0 0 0 rgba(61,220,132,.6)}70%,100%{box-shadow:0 0 0 10px rgba(61,220,132,0)}}
 /* marquee */
-.marq{background:var(--brand);color:#d5e3e1;overflow:hidden;border-top:1px solid rgba(255,255,255,.08)}
-.marq .track{display:flex;gap:42px;width:max-content;padding:14px 0;animation:slide 32s linear infinite;font-weight:500}
-.marq:hover .track{animation-play-state:paused}
-@keyframes slide{to{transform:translateX(-50%)}}
+.mq{background:var(--panel);border-block:1px solid var(--ln);overflow:hidden}
+.mq div{display:flex;gap:46px;width:max-content;padding:15px 0;font:500 .95rem var(--m);color:var(--mu);animation:mv 34s linear infinite}
+.mq:hover div{animation-play-state:paused}
+@keyframes mv{to{transform:translateX(-50%)}}
 
-/* sections */
-section{padding:72px 0}
-section h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin-bottom:8px}
-.lead{color:var(--muted);max-width:60ch;margin-bottom:30px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:60px}
-.stat{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px}
-.stat .num{font:700 2.6rem var(--head);color:var(--teal)}
-.stat p{color:var(--muted)}
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
-.filters button{font:500 .95rem var(--body);padding:8px 18px;border-radius:99px;border:2px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
-.filters button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.card{background:var(--surface);border:1px solid var(--line);border-left:8px solid var(--teal);border-radius:6px;padding:26px;transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(0,0,0,.12)}
-.card[hidden]{display:none}
-.card.mobile{border-left-color:var(--gold)}.card.auto{border-left-color:var(--red)}
-.card.feature{grid-column:1/-1}
-.card h3{font-size:1.35rem;margin-bottom:8px}
-.card p{color:var(--muted);max-width:70ch}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;list-style:none}
-.tags li{background:var(--bg);padding:3px 11px;border-radius:99px;font-size:.85rem;font-weight:500}
-.status{margin-top:12px;font-size:.9rem;font-weight:600;color:var(--ink)!important}
-.key{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:22px;font-size:.9rem;color:var(--muted)}
-.key i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:7px}
+section{padding:92px 0}
+/* vision */
+.vis{background:var(--blue);color:#04122b}
+.vis .lb{color:#04122b;opacity:.75}
+.vis h2{max-width:16ch}
+.vis p{max-width:62ch;font-size:1.12rem}
+.vis .abt{margin-top:16px}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:44px 0 36px}
+.st div{border-top:3px solid rgba(4,18,43,.45);padding-top:12px}
+.st .n{font:800 clamp(2.8rem,6vw,4.4rem) var(--d);line-height:1}
+.vis .cl{font:700 clamp(1.3rem,2.6vw,1.8rem) var(--d)}
+.int{margin-top:40px;background:#0b1f4d;color:var(--tx);border-radius:12px;padding:26px 28px;max-width:560px}
+.int h3{font-size:1.4rem;margin-bottom:12px}
+.int ul{list-style:none;display:grid;gap:7px}
+.int li::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--blue);margin-right:12px}
 
-/* gantt */
-.alt{background:var(--surface)}
-.gantt{border:1px solid var(--line);border-radius:8px;padding:22px;background:var(--bg)}
-.g-row{display:grid;grid-template-columns:230px 1fr;gap:16px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
-.g-row:last-child{border:0}
-.g-row strong{font-family:var(--head);font-size:1rem;display:block}
-.g-row small{color:var(--muted)}
-.track2{position:relative;height:26px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 20%)}
-.bar2{position:absolute;top:3px;height:20px;left:var(--l);width:var(--w);border-radius:5px;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
-.gantt.in .bar2{transform:scaleX(1)}
-.g-row:nth-child(2) .bar2{transition-delay:.15s}.g-row:nth-child(3) .bar2{transition-delay:.3s}.g-row:nth-child(4) .bar2{transition-delay:.45s}.g-row:nth-child(5) .bar2{transition-delay:.6s}
-.axis{display:grid;grid-template-columns:230px 1fr;gap:16px;font-size:.8rem;color:var(--muted);margin-bottom:4px}
-.axis div{display:grid;grid-template-columns:repeat(5,1fr)}
-.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
-.cols div{border-top:4px solid var(--brand);padding-top:14px}
-.cols h3{font-size:1.15rem;margin-bottom:6px}.cols p{color:var(--muted)}
+/* timelines */
+.ee{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.ee>div:first-child{position:sticky;top:92px;align-self:start}
+.ee h3.hd{font-size:1.7rem;margin:6px 0 24px}
+.tl{list-style:none;position:relative;margin-left:12px;padding-left:30px}
+.tl::before{content:"";position:absolute;left:0;top:6px;bottom:0;width:2px;background:var(--blue);transform:scaleY(0);transform-origin:top;transition:transform 1.4s ease}
+.tl.in::before{transform:scaleY(1)}
+.tl li{position:relative;background:var(--panel);border:1px solid var(--ln);border-radius:10px;padding:20px 22px;margin-bottom:18px;transition:border-color .2s}
+.tl li:hover{border-color:var(--blue)}
+.tl li::before{content:"";position:absolute;left:-39px;top:26px;width:16px;height:16px;border-radius:50%;background:var(--blue);border:3px solid var(--ink)}
+.tl time{font:500 .85rem var(--m);color:var(--cyan)}
+.tl h4{font:700 1.15rem var(--d);margin:2px 0}
+.tl .og{color:var(--mu);font-weight:500}
+.tl p{color:var(--mu);font-size:.95rem;margin-top:8px}
 
-/* contact */
-.contact{background:var(--brand);color:#fff}
-.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px}
-.contact p{color:#d5e3e1;margin:8px 0 22px;max-width:46ch}
-form{display:grid;gap:12px}
-label{font-size:.9rem;color:#d5e3e1}
-input,textarea{width:100%;padding:12px;border-radius:8px;border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font:inherit;margin-top:4px}
-input:focus,textarea:focus{border-color:var(--gold);outline:none}
-.links{display:flex;gap:12px;flex-wrap:wrap}
-footer{background:#061a1b;color:#9fb5b3;padding:22px 0;font-size:.9rem}
+/* skills */
+.alt{background:var(--navy)}
+.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.sk article{background:var(--panel);border:1px solid var(--ln);border-radius:12px;padding:26px;transition:transform .25s,border-color .25s}
+.sk article:hover{transform:translateY(-5px);border-color:var(--blue)}
+.ic{display:grid;place-items:center;width:46px;height:46px;border-radius:10px;background:var(--panel2);color:var(--blue);font:700 1rem var(--m);margin-bottom:14px}
+.sk h3{font-size:1.25rem;margin-bottom:12px}
+.tg{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.tg li{background:var(--ink);border:1px solid var(--ln);border-radius:6px;padding:4px 11px;font-size:.88rem}
 
-@media (max-width:860px){
- .hero .wrap,.contact .wrap{grid-template-columns:1fr}
- .grid,.cols,.stats{grid-template-columns:1fr}
- .g-row,.axis{grid-template-columns:1fr;gap:6px}
- .stage{min-height:460px}
+/* projects */
+.fl{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 30px}
+.fl button{font:500 .9rem var(--m);padding:8px 16px;border-radius:99px;border:1px solid var(--ln);background:none;color:var(--mu);cursor:pointer}
+.fl button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#04122b}
+.pj{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.pc{position:relative;background:var(--panel);border:1px solid var(--ln);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.pc:hover{transform:translateY(-5px);border-color:var(--blue)}
+.pc::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(30,123,255,.18),transparent 70%)}
+.pc:hover::after{opacity:1}
+.pc[hidden]{display:none}
+.pc.big{grid-column:1/-1}
+.pt{padding:22px;background:linear-gradient(135deg,#123a86,#0c1f4a 70%);min-height:150px}
+.bd{display:inline-block;background:var(--ink);color:var(--cyan);font:500 .8rem var(--m);padding:6px 12px;border-radius:6px}
+.pt h3{font-size:1.5rem;margin-top:20px}
+.pb{padding:22px;display:flex;flex-direction:column;gap:14px;flex:1}
+.pb p{color:var(--mu)}
+.pb .tg{margin-top:auto}
+.pb a{font:500 .95rem var(--m);color:var(--blue);text-decoration:none}
+.pb a:hover{text-decoration:underline}
+
+/* services */
+.sv{margin-top:30px}
+.sv article{display:grid;grid-template-columns:76px 1fr;gap:6px 22px;padding:28px 0;border-bottom:1px solid var(--ln)}
+.sv .ic{width:60px;height:60px;grid-row:span 2;font-size:1.15rem}
+.sv h3{font-size:1.5rem}
+.sv p{color:var(--mu);max-width:60ch}
+
+/* cv + contact */
+.cvb{background:var(--panel);border:1px solid var(--ln);border-radius:14px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.cvb h2{font-size:2.2rem;margin-bottom:6px}.cvb p{color:var(--mu);max-width:48ch}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.ct>div>p{color:var(--mu);max-width:48ch;margin-bottom:22px}
+.cl2{list-style:none;display:grid;gap:12px}
+.cl2 a,.cl2 button{display:flex;align-items:center;gap:14px;text-decoration:none;background:none;border:0;color:var(--tx);font:500 1.05rem var(--b);cursor:pointer;text-align:left}
+.cl2 .ic{width:42px;height:42px;margin:0}
+form{background:var(--panel);border:1px solid var(--ln);border-radius:14px;padding:28px;display:grid;gap:16px}
+label{font-weight:500;display:grid;gap:7px}
+input,textarea{width:100%;background:var(--ink);border:1px solid var(--ln);border-radius:8px;padding:13px;color:var(--tx);font:inherit}
+input:focus,textarea:focus{border-color:var(--blue);outline:none}
+footer{border-top:1px solid var(--ln);background:var(--navy);padding:54px 0 28px}
+.fg{display:flex;gap:18px;align-items:center;margin-bottom:14px}
+.fg strong{font:800 1.7rem var(--d)}
+footer p{color:var(--mu)}
+.fn{display:flex;flex-wrap:wrap;gap:8px 26px;margin:26px 0;list-style:none}
+.fn a{color:var(--mu);text-decoration:none}.fn a:hover{color:#fff}
+.cp{border-top:1px solid var(--ln);padding-top:20px;font-size:.9rem;color:var(--mu)}
+#up{position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;border:0;background:var(--blue);color:#04122b;font:700 1.2rem var(--m);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;z-index:60}
+#up.on{opacity:1;pointer-events:auto;transform:none}
+#ts{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);background:var(--panel2);border:1px solid var(--blue);padding:10px 18px;border-radius:8px;opacity:0;transition:.3s;z-index:90}
+#ts.on{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+
+.pc.rv,.sk article.rv{transition:opacity .7s,transform .4s,border-color .25s}
+.pc.rv.in:hover,.sk article.rv.in:hover{transform:translateY(-5px);transition-delay:0s!important}
+@media (max-width:900px){
+ .ee>div:first-child{position:static}
+ #mb{display:block}
+ #nav{position:fixed;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--ink);padding:14px 22px 22px;border-bottom:1px solid var(--ln);transform:translateY(-130%);transition:transform .3s}
+ #nav.open{transform:none}
+ .hero .w,.ee,.ct,.pj,.sk{grid-template-columns:1fr}
+ .hero{padding-top:100px}.k1{left:-6px}.k2{right:-8px}.k3{left:-10px}.k4{right:-4px}
+ .st{grid-template-columns:1fr}
+ .sv article{grid-template-columns:1fr}.sv .ic{grid-row:auto}
+ section{padding:68px 0}
  body{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){
  *{animation:none!important;transition:none!important}
- .marq{overflow-x:auto}
- .bar2{transform:none}
+ .rv{opacity:1;transform:none}.tl::before{transform:none}.mq{overflow-x:auto}
  html{scroll-behavior:auto}
 }
 </style>
 </head>
 <body>
-<div id="prog"></div>
-
-<header class="top">
-  <div class="wrap bar">
-    <a class="logo" href="#top">Etoju Emmanuel</a>
-    <nav aria-label="Main">
-      <a href="#work">Work</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
-      <button id="theme" type="button" aria-pressed="false">Dark mode</button>
-    </nav>
-  </div>
-</header>
-
-<div class="hero" id="top">
-  <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>
-  <div class="wrap">
-    <div>
-      <h1>Mobile apps and automation for businesses in Uganda</h1>
-      <p class="sub">I build <b id="type">Android apps</b><span class="caret" aria-hidden="true"></span></p>
-      <p class="about">I'm Etoju Emmanuel. I work with React Native, Expo and TypeScript, and I know customers well from years in field sales.</p>
-      <div class="cta">
-        <a class="btn main" href="#work">See my work</a>
-        <a class="btn" href="#contact">Start a project</a>
-      </div>
-    </div>
-    <div class="stage">
-      <span class="chip c1">TypeScript</span><span class="chip c2">Expo</span><span class="chip c3">Python</span>
-      <div class="phone" role="img" aria-label="Phone cycling through three example app screens: subscription plans, ride booking and an asset list">
-        <div class="scr on"><h4>Premium</h4>
-          <div class="plan silver">Silver <span>Basic</span></div>
-          <div class="plan gold">Gold <span>Popular</span></div>
-          <div class="plan plat">Platinum <span>Full access</span></div></div>
-        <div class="scr"><h4>Book a ride</h4>
-          <div class="map"><i></i></div>
-          <div class="row">Driver <em>3 min away</em></div>
-          <span class="go">Request ride</span></div>
-        <div class="scr"><h4>Assets</h4>
-          <div class="row">Laptop <em>Assigned</em></div>
-          <div class="row">Printer <em>In store</em></div>
-          <div class="row">Vehicle <em>Servicing</em></div>
-          <div class="row">Router <em>Assigned</em></div></div>
-      </div>
-      <span class="note">Illustrative screens</span>
-    </div>
-  </div>
-</div>
-
-<div class="marq" aria-label="Tools I use">
-  <div class="track" id="track">
-    <span>TypeScript</span><span>React Native</span><span>Expo</span><span>Python</span><span>MQL5</span><span>MetaTrader 5</span><span>Git and GitHub</span><span>Telegram bots</span><span>Android</span>
-  </div>
-</div>
+<div id="pg"></div>
+<header id="hd"><div class="w nv">
+  <a class="logo" href="#home" aria-label="Etoju Emmanuel, home">&lt;/&gt;</a>
+  <button id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  <nav id="nav" aria-label="Main">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a><a class="cv" href="#cv">CV</a>
+  </nav>
+</div></header>
 
 <main>
-<section id="work">
-  <div class="wrap">
-    <div class="stats">
-      <div class="stat"><div class="num" data-n="4">0</div><p>languages I work in</p></div>
-      <div class="stat"><div class="num" data-n="5">0</div><p>projects shown below</p></div>
-      <div class="stat"><div class="num" data-n="2">0</div><p>years working with customers</p></div>
+<section class="hero" id="home">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="w">
+    <div>
+      <p class="av"><i></i>Available for projects</p>
+      <p class="lb">// hello, world</p>
+      <h1>Hi, I'm Etoju Emmanuel.</h1>
+      <p class="role">I'm a <b id="ty">software developer</b><span class="cur" aria-hidden="true"></span></p>
+      <p class="in">Technology professional and software developer in Uganda. I build mobile and web apps with Expo, React Native and TypeScript, and I keep networks and systems running.</p>
+      <div class="cta">
+        <a class="btn f" href="#projects">Explore my projects</a>
+        <a class="btn" href="#contact">Contact me</a>
+        <a class="btn" href="cv.pdf" download>Download my CV</a>
+      </div>
     </div>
-    <h2>Selected work</h2>
-    <p class="lead">Mobile apps, business systems and automation. Filter by type, or see the code on GitHub.</p>
-    <div class="filters" role="group" aria-label="Filter projects">
-      <button type="button" data-f="all" aria-pressed="true">All</button>
-      <button type="button" data-f="mobile" aria-pressed="false">Mobile apps</button>
-      <button type="button" data-f="system" aria-pressed="false">Business systems</button>
-      <button type="button" data-f="auto" aria-pressed="false">Automation</button>
+    <div class="cd">
+      <div class="ph">
+        <span class="ring"></span>
+        <img src="photo.jpg" alt="Portrait of Etoju Emmanuel" width="520" height="520">
+        <span class="chip k1">Expo</span><span class="chip k2">TypeScript</span><span class="chip k3">React Native</span><span class="chip k4">SQL</span>
+      </div>
+      <h3>Etoju Emmanuel</h3>
+      <p class="sub">Technology Professional and Software Developer</p>
+      <p class="sig">Build. Innovate. Deliver.</p>
     </div>
-    <div class="grid" id="cards">
-      <article class="card mobile feature" data-cat="mobile">
-        <h3>AfuChat Premium page redesign</h3>
-        <p>I redesigned the Premium page in AfuChat's Android app, covering the Silver, Gold and Platinum plans. Each plan has its own colours and icons, and everything stays readable in light and dark themes. Prices, wallet balance, purchases, plan switching and cancellation work exactly as before.</p>
-        <ul class="tags"><li>Expo</li><li>React Native</li><li>TypeScript</li><li>Light and dark themes</li></ul>
-        <p class="status">Built on its own branch for review.</p>
-      </article>
-      <!-- EDIT: replace with the real details of your Asset Management System -->
-      <article class="card system" data-cat="system">
-        <h3>Asset Management System</h3>
-        <p>A system for recording and tracking an organisation's assets, so staff can see what exists, where it is and who is responsible for it.</p>
-        <ul class="tags"><li>Replace with your tools</li></ul>
-      </article>
-      <!-- EDIT: replace with the real details of your Real Estate project -->
-      <article class="card system" data-cat="system">
-        <h3>Real Estate project</h3>
-        <p>A property platform where buyers and renters browse listings and agents manage them.</p>
-        <ul class="tags"><li>Replace with your tools</li></ul>
-      </article>
-      <!-- EDIT: replace with the real details of your ride-booking project -->
-      <article class="card mobile" data-cat="mobile">
-        <h3>Ride-booking app</h3>
-        <p>A transport app where passengers request rides and drivers accept them.</p>
-        <ul class="tags"><li>Replace with your tools</li></ul>
-      </article>
-      <article class="card auto" data-cat="auto">
-        <h3>Trading automation tools</h3>
-        <p>Tools for MetaTrader 5, including a Python bot with a built-in kill switch and a gold (XAUUSD) scalping advisor controlled from Telegram. I test on demo accounts only and make no profit claims. Trading carries real risk of loss.</p>
-        <ul class="tags"><li>Python</li><li>MQL5</li><li>Telegram</li><li>MetaTrader 5</li></ul>
-        <p class="status">Gold advisor in development.</p>
-      </article>
+  </div>
+  <span class="scroll" aria-hidden="true"></span>
+</section>
+
+<div class="mq" aria-label="Technologies"><div id="mq"></div></div>
+
+<section class="vis" id="about">
+  <div class="w">
+    <p class="lb">// about</p>
+    <h2>Building Technology That Makes a Difference.</h2>
+    <p>My vision is to keep growing as a technology professional while contributing to innovative projects that make a meaningful difference. I am especially interested in where software engineering, network administration and mobile development meet. I believe the future belongs to people who combine technical knowledge, creativity and practical problem-solving to build useful solutions.</p>
+    <!-- EDIT: the first part of your About text was not visible in the screenshots, so this paragraph is my wording -->
+    <p class="abt">I hold a Diploma in Computer Science and Information Technology and work across software development, network administration and IT support. I enjoy blogging about tech and exploring new technologies. I speak English, Kiswahili, Luganda and Ateso, and I am based in Kyaliwajala, Uganda.</p>
+    <div class="st">
+      <div><div class="n" data-n="6">0</div>roles</div>
+      <div><div class="n" data-n="5">0</div>skill areas</div>
+      <div><div class="n" data-n="5">0</div>projects</div>
     </div>
-    <p style="margin-top:26px"><a href="https://github.com/etojuemmanuel" rel="noopener">See all my code on GitHub</a></p>
+    <p class="cl">Turning ideas into intelligent solutions.</p>
+    <div class="int"><h3>Interests</h3><ul>
+      <li>Exploring new technologies</li><li>Blogging about tech</li><li>Photography</li><li>Reading novels and newspapers</li><li>Traveling and hiking</li><li>Teamwork and leadership</li></ul></div>
   </div>
 </section>
 
-<section id="journey" class="alt">
-  <div class="wrap">
-    <h2>My journey</h2>
-    <p class="lead">From computer science studies to working with customers every day, and now building the software they use.</p>
-    <div class="gantt" id="gantt">
-      <div class="axis"><span></span><div><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div></div>
-      <div class="g-row"><div><strong>Diploma, Computer Science and IT</strong><small>Uganda Martyrs University</small></div><div class="track2"><div class="bar2" style="--l:0%;--w:60%"></div></div></div>
-      <div class="g-row"><div><strong>Field Sales Executive</strong><small>Lycamobile Uganda, Nov 2024 to Mar 2026</small></div><div class="track2"><div class="bar2" style="--l:56.7%;--w:28.3%;background:var(--gold)"></div></div></div>
-      <div class="g-row"><div><strong>Sales Executive</strong><small>Spiro, May to Nov 2026</small></div><div class="track2"><div class="bar2" style="--l:86.7%;--w:11.7%;background:var(--red)"></div></div></div>
-      <div class="g-row"><div><strong>Frontend developer</strong><small>AfuChat, Sep 2026 to now</small></div><div class="track2"><div class="bar2" style="--l:93.3%;--w:6.7%"></div></div></div>
+<section id="experience">
+  <div class="w">
+    <p class="lb">// journey</p>
+    <h2>Education and experience</h2>
+    <div class="ee" style="margin-top:34px">
+      <div><h3 class="hd">Education</h3><ol class="tl" id="edu"></ol></div>
+      <div><h3 class="hd">Experience</h3><ol class="tl" id="exp"></ol></div>
     </div>
-    <div class="cols" id="skills">
-      <div><h3>Build</h3><p>TypeScript, React Native and Expo for Android apps. Python and MQL5 for automation.</p></div>
-      <div><h3>Speak your language</h3><p>English, Kiswahili, Luganda and Ateso, so I can talk to your customers as well as your team.</p></div>
-      <div><h3>Understand customers</h3><p>Field sales taught me to design around real buyers, not just features.</p></div>
+  </div>
+</section>
+
+<section class="alt" id="skills">
+  <div class="w">
+    <p class="lb">// skills</p>
+    <h2>Skills and technologies</h2>
+    <div class="sk" id="sk"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="w">
+    <p class="lb">// projects</p>
+    <h2>Featured projects</h2>
+    <div class="fl" role="group" aria-label="Filter projects">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="mobile" aria-pressed="false">Mobile</button>
+      <button type="button" data-f="system" aria-pressed="false">Business systems</button>
+      <button type="button" data-f="auto" aria-pressed="false">Automation</button>
     </div>
+    <div class="pj" id="pj"></div>
+  </div>
+</section>
+
+<section class="alt" id="services">
+  <div class="w">
+    <p class="lb">// capabilities</p>
+    <h2>Where I contribute</h2>
+    <div class="sv" id="sv"></div>
+  </div>
+</section>
+
+<section id="cv">
+  <div class="w"><div class="cvb">
+    <div><h2>My CV</h2><p>Explore my complete professional profile, including education, experience, skills and projects.</p></div>
+    <a class="btn f" href="cv.pdf" download>Download my CV</a>
+  </div></div>
+</section>
+
+<section class="alt" id="contact">
+  <div class="w ct">
+    <div>
+      <p class="lb">// contact</p>
+      <h2>Let's Connect and Build Something Great.</h2>
+      <p>Whether you are a recruiter, technology professional, potential collaborator or organization looking for innovative technology solutions, I would be happy to connect.</p>
+      <ul class="cl2">
+        <li><a href="mailto:etojue@gmail.com"><span class="ic">@</span>etojue@gmail.com</a></li>
+        <li><a href="tel:0767217589"><span class="ic">&#9742;</span>0767217589</a></li>
+        <li><a href="https://wa.me/256767217589" rel="noopener"><span class="ic">&#9993;</span>Chat on WhatsApp</a></li>
+        <li><a href="https://github.com/etojuemmanuel" rel="noopener"><span class="ic">&gt;_</span>GitHub</a></li>
+        <li><button type="button" id="cp"><span class="ic">&#10697;</span>Copy email address</button></li>
+      </ul>
+    </div>
+    <form id="fm">
+      <label>Name<input name="n" required autocomplete="name"></label>
+      <label>Email<input name="e" type="email" required autocomplete="email"></label>
+      <label>Subject<input name="s" required></label>
+      <label>Message<textarea name="m" rows="5" required></textarea></label>
+      <button class="btn f" type="submit">Send message</button>
+    </form>
   </div>
 </section>
 </main>
 
-<section id="contact" class="contact">
-  <div class="wrap">
-    <div>
-      <h2>Have a project in mind?</h2>
-      <p>Tell me what you need built. I'll reply with questions, a plan and a timeline.</p>
-      <div class="links">
-        <button class="btn main" type="button" id="copy">Copy email</button>
-        <a class="btn" href="https://github.com/etojuemmanuel" rel="noopener">GitHub profile</a>
-      </div>
-      <p id="copied" role="status" style="margin-top:12px"></p>
-    </div>
-    <form id="form">
-      <label>Your name<input name="n" required autocomplete="name"></label>
-      <label>Your email<input name="e" type="email" required autocomplete="email"></label>
-      <label>What do you need?<textarea name="m" rows="4" required></textarea></label>
-      <button class="btn main" type="submit">Send by email</button>
-    </form>
-  </div>
-</section>
-
-<footer><div class="wrap">&copy; 2026 Etoju Emmanuel. Based in Uganda.</div></footer>
+<footer><div class="w">
+  <div class="fg"><a class="logo" href="#home" aria-label="Back to top">&lt;/&gt;</a><strong>Etoju Emmanuel</strong></div>
+  <p>Etoju Emmanuel | Technology Professional and Software Developer</p>
+  <p style="margin-top:8px">etojue@gmail.com &middot; 0767217589</p>
+  <ul class="fn"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#services">Services</a></li><li><a href="#cv">CV</a></li><li><a href="#contact">Contact</a></li></ul>
+  <p class="cp">&copy; 2026 Etoju Emmanuel. All rights reserved.</p>
+</div></footer>
+<button id="up" aria-label="Back to top">&uarr;</button>
+<div id="ts" role="status"></div>
+<noscript><p style="padding:20px;text-align:center">Please turn on JavaScript to see my experience, skills and projects.</p></noscript>
 
 <script>
 (function(){
-var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,root=document.documentElement;
-/* theme */
-var tb=document.getElementById('theme');
-try{var s=localStorage.getItem('theme');if(s)root.dataset.theme=s}catch(e){}
-if(!root.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches)root.dataset.theme='dark';
-function lab(){var d=root.dataset.theme==='dark';tb.textContent=d?'Light mode':'Dark mode';tb.setAttribute('aria-pressed',d)}
-lab();
-tb.onclick=function(){var n=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}lab()};
-/* scroll progress */
-var p=document.getElementById('prog'),q=false;
-addEventListener('scroll',function(){if(q)return;q=true;requestAnimationFrame(function(){var h=document.documentElement;p.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';q=false})},{passive:true});
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=function(i){return document.getElementById(i)};
+var GH='https://github.com/etojuemmanuel';
+/* ---- content ---- */
+var EDU=[["2022 - 2024","Diploma in Computer Science and Information Technology","Uganda Martyrs University","Network configuration, security and administration; programming and algorithm design; SQL and NoSQL databases; software engineering principles."],
+["Feb 2018 - Dec 2019","Certificate in Computer Science and Information Technology","UMCAT, Kampala","Network administration, system design, testing and maintenance, operating systems, data structures and computer architecture."],
+["2014 - 2017","Certificate of Education","Alliance High School, Mukono",""]];
+/* EDIT: your Bluehost site listed Spiro as IT Support Officer (Feb 2026 to present). Change this entry if that is the right title. */
+var EXP=[["Sep 2026 - Present","Frontend Developer (Practical Assessment)","AfuChat Technologies Limited","Redesigned the Premium subscription page (Silver, Gold and Platinum plans) of the AfuChat mobile app, built with Expo, React Native and TypeScript, preserving all existing behavior. Worked in reusable components with a fork, feature-branch and pull-request workflow on GitHub."],
+["May 2026 - Nov 2026","Sales Executive","Spiro, Soroti","Sold and supported customers in Soroti."],
+["Nov 2024 - Mar 2026","Field Sales Executive","Lycamobile Uganda, Soroti","Built client relationships, ran market research and competitor analysis, prepared sales reports, and trained and mentored junior sales staff."],
+["Jun 2024 - Aug 2024","Back End Developer","","Implemented APIs for data exchange between client and server, integrated front-end elements with server-side logic, and designed database structures for web applications."],
+["May 2024 - Sep 2024","IT Assistant Volunteer","Soroti district, Soroti","Technical support, hardware and software troubleshooting, computer network setup and maintenance, installation of IT equipment and software."],
+["Jun 2023 - Aug 2023","Network Admin Intern","ICTLABS, Ntinda","Configured routers and switches, monitored network traffic and performance, documented network configurations, and installed network hardware and software."]];
+var SK=[["{ }","Software Development",["Computer programming","Software development","Software engineering principles","SQL databases","NoSQL databases","Database design and integration"]],
+["&#8644;","Networking",["Network configuration","Router and switch configuration","Network monitoring","Network hardware installation","Network administration"]],
+["&#9881;","IT Support",["Technical support","Computer troubleshooting","Computer repair"]],
+["&#9645;","Mobile and Web",["Expo","React Native","TypeScript","Supabase","GitHub workflow"]],
+["&#9786;","People and Communication",["Leadership skills","Teamwork","Communication skills","Digital communication","Social media management","Customer relationship management"]]];
+var SV=[["IT","IT Support and Troubleshooting","Technical support for hardware, software and network issues, plus computer repair and new installations."],
+["&#9636;","Network Administration","Configuring and maintaining routers, switches and firewalls, with monitoring and documentation."],
+["</>","Software Development","Back end APIs, database design and mobile and web front ends."],
+["&#9638;","System Maintenance","Regular updates, backups and preventive maintenance to keep IT infrastructure reliable."]];
+var PJ=[["mobile","Practical assessment, in progress","AfuChat Premium subscription page","Redesign of the Premium subscription page (Silver, Gold and Platinum plans) of the AfuChat mobile app for native Android. Each plan has its own color identity and icon, readable in light and dark themes, with pricing, wallet, subscriptions and plan switching preserved.",["Expo","React Native","TypeScript","GitHub"],GH+'/AfuChat-Supa',1],
+["system","Personal and academic project","Asset Management System","A software project applying database design, back-end logic and user-facing interfaces.",["Database design","Back end","User interfaces"],GH],
+["system","Personal and academic project","Real Estate application","A real estate application built with database design, back-end logic and user-facing interfaces.",["Database design","Back end","User interfaces"],GH],
+["mobile","Personal and academic project","Transport / Ride-Booking application","A transport and ride-booking application covering database design, back-end logic and user-facing interfaces.",["Database design","Back end","User interfaces"],GH],
+["auto","Personal project, in development","Trading automation tools","MetaTrader 5 tools: a Python bot with a built-in kill switch and a gold (XAUUSD) scalping advisor controlled from Telegram. Tested on demo accounts only, with no profit claims. Trading carries real risk of loss.",["Python","MQL5","Telegram","MetaTrader 5"],GH,1]];
+/* ---- render ---- */
+function li(a){return '<li class="rv"><time>'+a[0]+'</time><h4>'+a[1]+'</h4>'+(a[2]?'<p class="og">'+a[2]+'</p>':'')+(a[3]?'<p>'+a[3]+'</p>':'')+'</li>'}
+$('edu').innerHTML=EDU.map(li).join('');$('exp').innerHTML=EXP.map(li).join('');
+function tg(a){return '<ul class="tg">'+a.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul>'}
+$('sk').innerHTML=SK.map(function(s){return '<article class="rv"><div class="ic">'+s[0]+'</div><h3>'+s[1]+'</h3>'+tg(s[2])+'</article>'}).join('');
+$('sv').innerHTML=SV.map(function(s){return '<article class="rv"><div class="ic">'+s[0]+'</div><h3>'+s[1]+'</h3><p>'+s[2]+'</p></article>'}).join('');
+$('pj').innerHTML=PJ.map(function(p){return '<article class="pc rv'+(p[6]?' big':'')+'" data-c="'+p[0]+'"><div class="pt"><span class="bd">'+p[1]+'</span><h3>'+p[2]+'</h3></div><div class="pb"><p>'+p[3]+'</p>'+tg(p[4])+'<a href="'+p[5]+'" rel="noopener">&gt;_ Code</a></div></article>'}).join('');
+var T=['Expo','React Native','TypeScript','Supabase','SQL','NoSQL','GitHub','Python','MQL5','Networking','Routers and switches','Technical support'];
+$('mq').innerHTML=T.concat(T).map(function(t){return '<span>'+t+'</span>'}).join('');
+/* ---- nav ---- */
+var nav=$('nav'),mb=$('mb');
+mb.onclick=function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+var links=nav.querySelectorAll('a');
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('main section[id]').forEach(function(s){so.observe(s)});
+/* progress + back to top */
+var pg=$('pg'),up=$('up'),q=false;
+addEventListener('scroll',function(){if(q)return;q=true;requestAnimationFrame(function(){var h=document.documentElement,y=h.scrollTop;pg.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+'%';up.classList.toggle('on',y>700);q=false})},{passive:true});
+up.onclick=function(){scrollTo({top:0})};
 /* typing */
-var w=['Android apps','business systems','automation tools','things people use daily'],wi=0,ci=0,del=false,el=document.getElementById('type');
-function tick(){var t=w[wi];el.textContent=t.slice(0,ci);
- if(!del&&ci<t.length){ci++;setTimeout(tick,70)}else if(!del){del=true;setTimeout(tick,1500)}
- else if(ci>0){ci--;setTimeout(tick,35)}else{del=false;wi=(wi+1)%w.length;setTimeout(tick,300)}}
+var R=['software developer','mobile app builder','network administrator','IT support professional'],ri=0,ci=0,dl=false,ty=$('ty');
+function tick(){var t=R[ri];ty.textContent=t.slice(0,ci);
+ if(!dl&&ci<t.length){ci++;setTimeout(tick,75)}else if(!dl){dl=true;setTimeout(tick,1500)}
+ else if(ci>0){ci--;setTimeout(tick,35)}else{dl=false;ri=(ri+1)%R.length;setTimeout(tick,300)}}
 if(!rm)tick();
-/* phone screens */
-var sc=document.querySelectorAll('.scr'),i=0;
-if(!rm)setInterval(function(){sc[i].classList.remove('on');i=(i+1)%sc.length;sc[i].classList.add('on')},3400);
-/* marquee clone */
-var tr=document.getElementById('track');
-if(!rm){var c=tr.cloneNode(true);c.removeAttribute('id');Array.prototype.forEach.call(c.children,function(x){tr.appendChild(x.cloneNode(true)).setAttribute('aria-hidden','true')})}
-/* filters */
-var fb=document.querySelectorAll('.filters button'),cards=document.querySelectorAll('#cards .card');
-fb.forEach(function(b){b.onclick=function(){fb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
- cards.forEach(function(c){c.hidden=b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f})}});
-/* counters + gantt on view */
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);
- if(e.target.id==='gantt')e.target.classList.add('in');
- else{var n=+e.target.dataset.n,t0=null;if(rm){e.target.textContent=n;return}
-  (function f(t){t0=t0||t;var k=Math.min((t-t0)/1200,1);e.target.textContent=Math.round(n*k);if(k<1)requestAnimationFrame(f)})(performance.now())}})},{threshold:.4});
-document.querySelectorAll('.num,#gantt').forEach(function(x){io.observe(x)});
-if(rm)document.getElementById('gantt').classList.add('in');
+/* reveal, counters, timeline line */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;io.unobserve(t);
+ if(t.classList.contains('n')){var n=+t.dataset.n,s=null;if(rm){t.textContent=n;return}
+  (function f(x){s=s||x;var k=Math.min((x-s)/1300,1);t.textContent=Math.round(n*k);if(k<1)requestAnimationFrame(f)})(performance.now())}
+ else t.classList.add('in')})},{threshold:.15});
+document.querySelectorAll('.rv,.tl,.n').forEach(function(x,i){x.style.transitionDelay=x.classList.contains('rv')?(i%3)*80+'ms':'';io.observe(x)});
+/* filter */
+var fb=document.querySelectorAll('.fl button'),pc=document.querySelectorAll('.pc');
+fb.forEach(function(b){b.onclick=function(){fb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});pc.forEach(function(c){c.hidden=b.dataset.f!=='all'&&c.dataset.c!==b.dataset.f})}});
+$('pj').addEventListener('pointermove',function(e){var c=e.target.closest('.pc');if(c){var r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}});
 /* contact */
-var em='etojue@gmail.com',msg=document.getElementById('copied');
-document.getElementById('copy').onclick=function(){
- if(navigator.clipboard)navigator.clipboard.writeText(em).then(function(){msg.textContent='Email copied: '+em},function(){msg.textContent='Email me at '+em});
- else msg.textContent='Email me at '+em};
-document.getElementById('form').onsubmit=function(ev){ev.preventDefault();var f=ev.target;
- location.href='mailto:'+em+'?subject='+encodeURIComponent('Project enquiry from '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+'\n'+f.e.value)};
+var em='etojue@gmail.com',ts=$('ts');
+function toast(m){ts.textContent=m;ts.classList.add('on');setTimeout(function(){ts.classList.remove('on')},2400)}
+$('cp').onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText(em).then(function(){toast('Email copied')},function(){toast(em)});else toast(em)};
+$('fm').onsubmit=function(ev){ev.preventDefault();var f=ev.target;location.href='mailto:'+em+'?subject='+encodeURIComponent(f.s.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+'\n'+f.e.value)};
+/* network canvas */
+var c=$('net'),x=c.getContext('2d'),W,H,P=[],run=true;
+function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;var n=Math.min(70,Math.floor(W*H/16000));P=[];for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45})}
+function fr(){x.clearRect(0,0,W,H);for(var i=0;i<P.length;i++){var a=P[i];if(run&&!rm){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1}
+ x.fillStyle='rgba(43,212,224,.75)';x.beginPath();x.arc(a.x,a.y,1.8,0,7);x.fill();
+ for(var j=i+1;j<P.length;j++){var b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<135){x.strokeStyle='rgba(30,123,255,'+(1-d/135)*.55+')';x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}}
+ if(run&&!rm)requestAnimationFrame(fr)}
+rs();fr();addEventListener('resize',function(){rs();if(rm)fr()});
+new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!run&&!rm){run=true;fr()}run=v}).observe(c);
 })();
 </script>
 </body>
